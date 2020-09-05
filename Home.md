@@ -1,6 +1,4 @@
-# Paq
-
-## TODO
+## To do List
 
 - [ ] Generate code from AST
 - [ ] Allow `import from` statements
