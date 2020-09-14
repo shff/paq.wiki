@@ -9,5 +9,5 @@
   - [ ] Allow ES6 classes
   - [ ] Allow `?.` before array access and calls
   - [ ] Perform ES6 to ES5 transformation
-  - [ ] Allow `for ... of`
-  - [ ] Allow `for ... in`
+  - [x] Allow `for ... of`
+  - [x] Allow `for ... in`
