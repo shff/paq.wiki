@@ -7,7 +7,7 @@
 - [ ] Complete ES6 support
   - [ ] Allow `import from` statements
   - [ ] Allow ES6 classes
-  - [ ] Allow `?.` before array access and calls
-  - [ ] Perform ES6 to ES5 transformation
+  - [x] Allow `?.` before array access and calls
   - [x] Allow `for ... of`
   - [x] Allow `for ... in`
+- [ ] Perform ES6 to ES5 transformation
