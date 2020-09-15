@@ -12,6 +12,7 @@
   - [ ] Allow ES6 classes
   - [ ] Allow `??=`
   - [ ] `async`/`await`
+- [ ] JSX
 - [ ] Perform ES6 to ES5 transformation
   - [x] `import 'x'`
   - [ ] `import x from 'y'`
