@@ -1,5 +1,9 @@
 ## To do List
 
+- [ ] Basic JS support
+  - [ ] `do...while` loops
+  - [ ] Proper identifiers
+  - [ ] Proper reserved words
 - [ ] Complete ES6 support
   - [x] Allow `import from` statements
   - [x] Allow `?.` before array access and calls
@@ -7,6 +11,7 @@
   - [x] Allow `for ... in`
   - [ ] Allow ES6 classes
   - [ ] Allow `??=`
+  - [ ] `async`/`await`
 - [ ] Perform ES6 to ES5 transformation
   - [x] `import 'x'`
   - [ ] `import x from 'y'`
