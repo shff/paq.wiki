@@ -9,7 +9,10 @@
   - [x] Allow `?.` before array access and calls
   - [x] Allow `for ... of`
   - [x] Allow `for ... in`
-  - [ ] Allow ES6 classes
+  - [x] Allow ES6 classes
+    - [ ] `extends`
+    - [ ] `static` methods
+    - [ ] `get` / `set`
   - [ ] Allow `??=`
   - [ ] `async`/`await`
 - [ ] JSX
