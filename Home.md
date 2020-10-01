@@ -1,7 +1,7 @@
 ## To do List
 
 - [ ] Basic JS support
-  - [ ] `do...while` loops
+  - [x] `do...while` loops
   - [ ] Proper identifiers
   - [ ] Proper reserved words
 - [ ] Complete ES6 support
@@ -11,8 +11,8 @@
   - [x] Allow `for ... in`
   - [x] Allow ES6 classes
     - [ ] `extends`
-    - [ ] `static` methods
-    - [ ] `get` / `set`
+    - [x] `static` methods
+    - [x] `get` / `set`
   - [ ] Allow `??=`
   - [ ] `async`/`await`
 - [ ] JSX
